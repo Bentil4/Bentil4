@@ -102,11 +102,11 @@ _No public activity in the last 90 days._
 <!--REPOS:START-->
 | Repo | What it is | Language | Updated |
 | --- | --- | --- | --- |
-| [outfit-fashion](https://github.com/Bentil4/outfit-fashion) | - | HTML | yesterday |
-| [garden-service](https://github.com/Bentil4/garden-service) | EcoSculpt landscaping and gardening landing page (Angular 22, Spartan UI, Tailwind) | TypeScript | 84 days ago |
-| [media-library-production](https://github.com/Bentil4/media-library-production) | Media Library API — production-readiness lab: testing, env config, CI/CD, logging, and… | TypeScript | 147 days ago |
-| [task-tracker](https://github.com/Bentil4/task-tracker) | - | TypeScript | 205 days ago |
-| [task-backend](https://github.com/Bentil4/task-backend) | A RESTful API Backend system for managing tasks, built using express.js The API allow u… | - | 261 days ago |
+| [outfit-fashion](https://github.com/Bentil4/outfit-fashion) | - | HTML | 2 days ago |
+| [garden-service](https://github.com/Bentil4/garden-service) | EcoSculpt landscaping and gardening landing page (Angular 22, Spartan UI, Tailwind) | TypeScript | 85 days ago |
+| [media-library-production](https://github.com/Bentil4/media-library-production) | Media Library API — production-readiness lab: testing, env config, CI/CD, logging, and… | TypeScript | 148 days ago |
+| [task-tracker](https://github.com/Bentil4/task-tracker) | - | TypeScript | 206 days ago |
+| [task-backend](https://github.com/Bentil4/task-backend) | A RESTful API Backend system for managing tasks, built using express.js The API allow u… | - | 262 days ago |
 <!--REPOS:END-->
 
 ## 🛠️ Tech Stack & Tools
